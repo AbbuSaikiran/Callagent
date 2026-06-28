@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+python-dotenv
+twilio
+openai
+elevenlabs
+httpx
+pytest
+pytest-asyncio
